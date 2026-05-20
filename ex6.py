@@ -78,6 +78,6 @@ while True:
         "\nTiếp tục nhập nhân viên khác? (y/n): "
     )
 
-    if continue_choice.lower() == "n":
+    if continue_choice == "n" or continue_choice == "N"  :
         break
 print("\nĐã đóng hệ thống Kiosk HR!")
